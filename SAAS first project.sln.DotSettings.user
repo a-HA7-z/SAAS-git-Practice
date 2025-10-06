@@ -1,0 +1,20 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=f87b0067_002Db3f8_002D446b_002D972c_002D8c24ebca788a/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="CheckBalance_notEnoughBalanceCheck" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.CheckBalance_notEnoughBalanceCheck&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.CheckBalance_ShouldReturnBalanceMinusFee&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.WithdrawTest_MaxLimitError&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.WithdrawTest_notEnoughBalance&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.WithdrawTest_Success&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.ProfitCalculation_SAVING_ACC&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.ProfitCalculation_SALARY_and_NRI_ACC&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.DepositTest_MaxLimitError&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.DepositTest_Success&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.LoanRequest_AccountNotFound&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.LoanRequest_MaxLimitError&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.LoanRequest_NotEnoughCreditError&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.LoanRequest_&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.LoanRequest2_AccountNotFound&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::CF287D7A-BB59-4C84-ACEB-125B8963FF3D::net9.0::TestProject.AccountTests.LoanRequest2_Success&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
